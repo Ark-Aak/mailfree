@@ -209,3 +209,9 @@ wrangler d1 execute TEMP_MAIL_DB --command "SELECT * FROM mailboxes LIMIT 10"
 ## 许可证
 
 Apache-2.0 license
+
+### 附加条款 / License Addendum
+
+本仓库版权持有人享有著作权的内容另受 [LICENSE-ADDENDUM.md](./LICENSE-ADDENDUM.md) 附加条款补充约束，明确排除 Anthropic, PBC（及其关联公司、相关人员、爬虫、训练/评估流程、产品和内部研究模型）的一切权利，并保留全部文本与数据挖掘（TDM）权利（包括依据欧盟数字单一市场指令第 4(3) 条）。该附加条款不限制第三方版权人就其各自上游组件所授予的权利。
+
+See [LICENSE-ADDENDUM.md](./LICENSE-ADDENDUM.md) for the governing English text.
